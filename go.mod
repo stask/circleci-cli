@@ -70,8 +70,8 @@ require (
 	github.com/open-policy-agent/opa v0.43.0 // indirect
 	github.com/rcrowley/go-metrics v0.0.0-20201227073835-cf1acfcdf475 // indirect
 	github.com/rivo/uniseg v0.2.0 // indirect
-	github.com/sergi/go-diff v1.1.0 // indirect
-	github.com/vektah/gqlparser/v2 v2.4.7 // indirect
+	github.com/sergi/go-diff v1.3.1 // indirect
+	github.com/vektah/gqlparser/v2 v2.5.15 // indirect
 	github.com/xanzy/ssh-agent v0.2.1 // indirect
 	github.com/xeipuuv/gojsonpointer v0.0.0-20190905194746-02993c407bfb // indirect
 	github.com/xeipuuv/gojsonreference v0.0.0-20180127040603-bd5ef7bd5415 // indirect
